@@ -1,0 +1,10 @@
+bankingapp/
+│
+├── main/
+│   └── MainApp.java
+│
+├── model/
+│   └── BankAccount.java
+│
+└── service/
+    └── BankService.java
